@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HBDDDDDD</title>
+<meta name="theme-color" content="#244B35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="frog" viewBox="0 0 120 100">
+    <ellipse cx="60" cy="68" rx="42" ry="28" fill="#71966B"/>
+    <ellipse cx="60" cy="79" rx="27" ry="15" fill="#B9D0A5"/>
+    <circle cx="36" cy="40" r="15" fill="#71966B"/><circle cx="84" cy="40" r="15" fill="#71966B"/>
+    <circle cx="36" cy="40" r="10" fill="#F5F3E7"/><circle cx="84" cy="40" r="10" fill="#F5F3E7"/>
+    <circle class="pupil" cx="37" cy="41" r="5" fill="#244B35"/><circle class="pupil" cx="83" cy="41" r="5" fill="#244B35"/>
+    <circle cx="33" cy="64" r="5" fill="#F5F3E7" opacity=".45"/><circle cx="87" cy="64" r="5" fill="#F5F3E7" opacity=".45"/>
+    <path d="M48 64 Q60 75 72 64" stroke="#244B35" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="pad" viewBox="0 0 100 60">
+    <ellipse cx="50" cy="32" rx="46" ry="24" fill="#667B48"/>
+    <ellipse cx="50" cy="30" rx="42" ry="21" fill="#71966B"/>
+    <path d="M50 30 L88 20 M50 30 L84 42 M50 30 L16 38 M50 30 L22 18" stroke="#244B35" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="lotus" viewBox="0 0 80 60">
+    <ellipse cx="22" cy="34" rx="9" ry="20" fill="#B9D0A5" transform="rotate(-50 22 50)"/>
+    <ellipse cx="58" cy="34" rx="9" ry="20" fill="#B9D0A5" transform="rotate(50 58 50)"/>
+    <ellipse cx="32" cy="30" rx="9" ry="22" fill="#F5F3E7" transform="rotate(-22 32 52)"/>
+    <ellipse cx="48" cy="30" rx="9" ry="22" fill="#F5F3E7" transform="rotate(22 48 52)"/>
+    <ellipse cx="40" cy="28" rx="9" ry="23" fill="#F5F3E7"/>
+    <circle cx="40" cy="46" r="3.5" fill="#E6C86E"/>
+  </symbol>
+  <symbol id="reed" viewBox="0 0 40 120">
+    <path d="M20 120 Q18 70 22 8" stroke="#667B48" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M21 36 Q36 28 38 12 Q24 16 21 36Z M20 70 Q6 62 4 46 Q18 50 20 70Z" fill="#71966B"/>
+  </symbol>
+</svg>
+
+<!-- OPENING SCREEN -->
+<section id="opening" class="opening" aria-label="Pembuka">
+  <div class="scene" id="scene">
+    <div class="rays" aria-hidden="true"></div>
+    <div class="particles" data-n="22" aria-hidden="true"></div>
+    <svg class="deco pad p1" viewBox="0 0 100 60"><use href="#pad"/></svg>
+    <svg class="deco pad p2" viewBox="0 0 100 60"><use href="#pad"/></svg>
+    <svg class="deco pad p3" viewBox="0 0 100 60"><use href="#pad"/></svg>
+    <svg class="deco lotus l1" viewBox="0 0 80 60"><use href="#lotus"/></svg>
+    <svg class="deco lotus l2" viewBox="0 0 80 60"><use href="#lotus"/></svg>
+    <svg class="deco reed r1" viewBox="0 0 40 120"><use href="#reed"/></svg>
+    <svg class="deco reed r2" viewBox="0 0 40 120"><use href="#reed"/></svg>
+    <div class="center">
+      <div class="frog-stage">
+        <span class="ring"></span><span class="ring d"></span>
+        <svg class="hero-frog" viewBox="0 0 160 130" role="img" aria-label="Kodok kecil di atas daun teratai">
+          <use href="#pad" x="0" y="50" width="160" height="96"/>
+          <use href="#frog" x="30" y="0" width="100" height="83" class="bob"/>
+        </svg>
+      </div>
+      <h1>Hey, someone has a special day today...</h1>
+      <p class="sub">A little surprise awaits you😜👈</p>
+      <button class="btn" id="openBtn">bukakkkk🥳🥳</button>
+    </div>
+  </div>
+</section>
+
+<nav class="nav" id="nav" hidden aria-label="Navigasi">
+  <a href="#birthday">Birthday</a><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#closing">Closing</a>
+</nav>
+
+<main id="main" hidden>
+
+<!-- BIRTHDAY -->
+<section id="birthday" class="sec deep birthday">
+  <div class="rays soft" aria-hidden="true"></div>
+  <div class="particles" data-n="14" aria-hidden="true"></div>
+  <svg class="side lotus sway s1" viewBox="0 0 80 60"><use href="#lotus"/></svg>
+  <svg class="side lotus sway s2" viewBox="0 0 80 60"><use href="#lotus"/></svg>
+  <div class="in">
+    <svg class="party-frog" viewBox="0 -14 120 114" aria-label="Kodok memakai topi pesta">
+      <use href="#frog" width="120" height="100" class="bob"/>
+      <polygon points="46,22 60,-12 74,22" fill="#B9D0A5" stroke="#F5F3E7" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="60" cy="-12" r="4" fill="#F5F3E7"/>
+    </svg>
+    <h2>Happy Birthday!</h2>
+    <p class="subtitle">Today is all about you.</p>
+    <p class="name" id="nameSlot">Sahabat</p>
+    <svg class="cake" viewBox="0 0 160 130" aria-label="Kue ulang tahun">
+      <rect x="22" y="78" width="116" height="42" rx="8" fill="#71966B"/>
+      <rect x="34" y="50" width="92" height="34" rx="8" fill="#B9D0A5"/>
+      <path d="M22 88 q10 12 20 0 t20 0 t20 0 t20 0 t20 0 t18 0" fill="#F5F3E7"/>
+      <path d="M34 58 q8 10 15 0 t15 0 t15 0 t15 0 t14 0" fill="#F5F3E7"/>
+      <g fill="#F5F3E7"><rect x="60" y="30" width="6" height="22" rx="2"/><rect x="94" y="30" width="6" height="22" rx="2"/></g>
+      <g class="flame" fill="#E6C86E"><path d="M63 12 q-6 9 0 15 q6 -6 0 -15z"/><path d="M97 12 q-6 9 0 15 q6 -6 0 -15z"/></g>
+    </svg>
+    <p class="msg" id="birthdayMsg"></p>
+  </div>
+</section>
+
+<!-- LITTLE MEMORIES -->
+<section id="memories" class="sec cream">
+  <h2>Little Memories</h2>
+  <p class="subtitle">Some moments are worth keeping.</p>
+  <div class="album" id="album"></div>
+</section>
+
+<!-- LETTERS FROM FRIENDS -->
+<section id="letters" class="sec water">
+  <h2>Letters from Friends</h2>
+  <p class="subtitle">Little wishes from wonderful people.</p>
+  <div class="letters" id="letterList"></div>
+</section>
+
+<!-- CLOSING -->
+<section id="closing" class="sec moss closing">
+  <div class="particles" data-n="10" aria-hidden="true"></div>
+  <div class="in">
+    <h2>Stay Wonderful!</h2>
+    <p class="msg" id="closingMsg"></p>
+    <svg class="end-frog" viewBox="0 0 160 130" aria-label="Kodok duduk di atas daun teratai">
+      <use href="#pad" x="0" y="50" width="160" height="96"/>
+      <use href="#frog" x="30" y="0" width="100" height="83" class="bob"/>
+    </svg>
+    <p class="sign" id="closingSign"></p>
+  </div>
+</section>
+
+</main>
+
+<!-- Tombol musik (satu-satunya kontrol musik) -->
+<button class="music" id="musicBtn" hidden aria-label="Putar musik">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path id="musicIcon" d="M8 5v14l11-7z"/></svg>
+</button>
+<audio id="audio" loop preload="auto"></audio>
+
+<dialog id="lightbox" class="lightbox"><button class="close" id="lbClose" aria-label="Tutup">×</button><div id="lbBody"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
